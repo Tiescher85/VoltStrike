@@ -1,0 +1,24 @@
+{
+  "SchemaVersion": 2,
+  "TickSeconds": 20.0,
+  "StrikeChancePercent": 1.5,
+  "WeatherGate": {
+    "MinRain": 0.6,
+    "MinOvercast": 0.7
+  },
+  "Outcome": {
+    "KillChance": 0.1,
+    "MinHits": 1,
+    "MaxHits": 5,
+    "HealthMin": 0.35,
+    "HealthMax": 0.65,
+    "BreakLegs": false,
+    "BleedChance": 0.75,
+    "BleedSourcesMin": 1,
+    "BleedSourcesMax": 3,
+    "DamageClothes": true,
+    "ClothesDamageLevel": 2,
+    "DamageAttachments": true,
+    "AttachmentDamageLevel": 1
+  }
+}
